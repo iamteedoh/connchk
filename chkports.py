@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """connchk / chkports — a small, colorful TCP port reachability checker.
 
 Runs either non-interactively (hosts and ports supplied as flags/arguments) or
