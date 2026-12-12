@@ -1,4 +1,4 @@
-# SPDX-License-Identifier: GPL-3.0-or-later
+# SPDX-License-Identifier: AGPL-3.0-or-later
 """connchk — run the port check locally or on a remote host over SSH.
 
 Wraps chkports.py with a local/remote switch. Remote mode connects with
